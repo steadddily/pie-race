@@ -2,7 +2,7 @@
  "startsOn": "2026-11-01",
  "endsOn": "2026-12-15",
  "minToPlace": 4,
- "updatedAt": "2026-12-02T16:20:25Z",
+ "updatedAt": "2026-12-02T17:20:29Z",
  "standings": [
   {
    "rank": 1,
@@ -54,108 +54,108 @@
   },
   {
    "rank": 9,
-   "name": "Vashon R.",
+   "name": "Amanda R.",
    "policies": 1,
    "qualified": false
   },
   {
    "rank": 10,
+   "name": "Vashon R.",
+   "policies": 1,
+   "qualified": false
+  },
+  {
+   "rank": 11,
    "name": "Addison M.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Aida M.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
-   "name": "Amanda R.",
-   "policies": 0,
-   "qualified": false
-  },
-  {
-   "rank": 10,
+   "rank": 11,
    "name": "Brandon R.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Colby B.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Delaney G.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Josh M.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Kate W.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Malorri C.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Megan M.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Melissa P.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Myriah A.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Robert S.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Skyler S.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Sydney P.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Vang T.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Wolfgang R.",
    "policies": 0,
    "qualified": false
