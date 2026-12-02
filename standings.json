@@ -2,7 +2,7 @@
  "startsOn": "2026-11-01",
  "endsOn": "2026-12-15",
  "minToPlace": 4,
- "updatedAt": "2026-12-02T15:20:20Z",
+ "updatedAt": "2026-12-02T16:20:25Z",
  "standings": [
   {
    "rank": 1,
@@ -30,132 +30,132 @@
   },
   {
    "rank": 5,
-   "name": "Jason M.",
+   "name": "Kalani H.",
    "policies": 1,
    "qualified": false
   },
   {
    "rank": 6,
-   "name": "Rose A.",
+   "name": "Jason M.",
    "policies": 1,
    "qualified": false
   },
   {
    "rank": 7,
-   "name": "Dana R.",
+   "name": "Rose A.",
    "policies": 1,
    "qualified": false
   },
   {
    "rank": 8,
-   "name": "Vashon R.",
+   "name": "Dana R.",
    "policies": 1,
    "qualified": false
   },
   {
    "rank": 9,
+   "name": "Vashon R.",
+   "policies": 1,
+   "qualified": false
+  },
+  {
+   "rank": 10,
    "name": "Addison M.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Aida M.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Amanda R.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Brandon R.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Colby B.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Delaney G.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Josh M.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
-   "name": "Kalani H.",
-   "policies": 0,
-   "qualified": false
-  },
-  {
-   "rank": 9,
+   "rank": 10,
    "name": "Kate W.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Malorri C.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Megan M.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Melissa P.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Myriah A.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Robert S.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Skyler S.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Sydney P.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Vang T.",
    "policies": 0,
    "qualified": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Wolfgang R.",
    "policies": 0,
    "qualified": false
