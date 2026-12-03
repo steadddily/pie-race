@@ -2,7 +2,7 @@
  "startsOn": "2026-11-01",
  "endsOn": "2026-12-15",
  "minToPlace": 4,
- "updatedAt": "2026-12-03T11:21:21Z",
+ "updatedAt": "2026-12-03T14:21:31Z",
  "standings": [
   {
    "rank": 1,
@@ -30,25 +30,25 @@
   },
   {
    "rank": 5,
+   "name": "Dana R.",
+   "policies": 2,
+   "qualified": false
+  },
+  {
+   "rank": 6,
    "name": "Kalani H.",
    "policies": 1,
    "qualified": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "Jason M.",
    "policies": 1,
    "qualified": false
   },
   {
-   "rank": 7,
-   "name": "Rose A.",
-   "policies": 1,
-   "qualified": false
-  },
-  {
    "rank": 8,
-   "name": "Dana R.",
+   "name": "Rose A.",
    "policies": 1,
    "qualified": false
   },
