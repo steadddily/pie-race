@@ -2,7 +2,7 @@
  "startsOn": "2026-11-01",
  "endsOn": "2026-12-15",
  "minToPlace": 4,
- "updatedAt": "2026-12-04T14:22:36Z",
+ "updatedAt": "2026-12-04T20:22:52Z",
  "standings": [
   {
    "rank": 1,
@@ -151,12 +151,6 @@
   {
    "rank": 11,
    "name": "Vang T.",
-   "policies": 0,
-   "qualified": false
-  },
-  {
-   "rank": 11,
-   "name": "Wolfgang R.",
    "policies": 0,
    "qualified": false
   }
