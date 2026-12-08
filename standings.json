@@ -2,12 +2,12 @@
  "startsOn": "2026-11-01",
  "endsOn": "2026-12-15",
  "minToPlace": 4,
- "updatedAt": "2026-12-07T20:26:21Z",
+ "updatedAt": "2026-12-08T01:26:35Z",
  "standings": [
   {
    "rank": 1,
    "name": "Anna J.",
-   "policies": 4,
+   "policies": 5,
    "qualified": true
   },
   {
