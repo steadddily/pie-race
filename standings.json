@@ -2,7 +2,7 @@
  "startsOn": "2026-11-01",
  "endsOn": "2026-12-15",
  "minToPlace": 4,
- "updatedAt": "2026-12-15T17:30:33Z",
+ "updatedAt": "2026-12-15T23:30:51Z",
  "standings": [
   {
    "rank": 1,
@@ -72,19 +72,7 @@
   },
   {
    "rank": 12,
-   "name": "Addison M.",
-   "policies": 0,
-   "qualified": false
-  },
-  {
-   "rank": 12,
    "name": "Aida M.",
-   "policies": 0,
-   "qualified": false
-  },
-  {
-   "rank": 12,
-   "name": "Brandon R.",
    "policies": 0,
    "qualified": false
   },
